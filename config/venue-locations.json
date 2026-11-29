@@ -13647,5 +13647,159 @@
   "name|화성|빵마담살롱": null,
   "name|화성|CU화성동탄고점": null,
   "name|화성|한가네 집밥": null,
-  "name|화성|꿈꾸는시루": null
+  "name|화성|꿈꾸는시루": null,
+  "name|화성|홀스커피(HORSE COFFE": null,
+  "name|화성|김가네부뚜막찌개": null,
+  "name|화성|백미헌": null,
+  "name|화성|홈마켓": null,
+  "name|화성|(주)커피빈코리아": null,
+  "name|화성|샐러디 동탄영천점": {
+    "address": "경기 화성시 동탄구 동탄순환대로 697",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "샐러디 동탄영천점",
+    "location": {
+      "lat": 37.2068961,
+      "lng": 127.11032564,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/804534602"
+    }
+  },
+  "name|화성|베론(Verron)": null,
+  "name|화성|안녕리 만두전골": {
+    "address": "경기 화성시 병점구 장조2로 12",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "안녕리만두전골",
+    "location": {
+      "lat": 37.20416683,
+      "lng": 126.99930722,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/293026882"
+    }
+  },
+  "name|화성|파리바게뜨 도이점": null,
+  "name|화성|효자석갈비": {
+    "address": "경기 화성시 병점구 효행로 576",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "효자석갈비",
+    "location": {
+      "lat": 37.20431993,
+      "lng": 126.99561465,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/463724164"
+    }
+  },
+  "name|화성|꽃 한 조각": {
+    "address": "경기 화성시 만세구 남양읍 남양로862번길 42",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "꽃한조각",
+    "location": {
+      "lat": 37.21177428,
+      "lng": 126.83721484,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/1118614338"
+    }
+  },
+  "name|화성|까치네": null,
+  "name|화성|담은샤브칼국수(진안": null,
+  "name|화성|(주)다농식자재마트": null,
+  "name|화성|서화성농협하나로마트": null,
+  "name|화성|타코닷 동탄점": {
+    "address": "경기 화성시 동탄구 동탄공원로3길 28",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "타코닷 동탄점",
+    "location": {
+      "lat": 37.20857497,
+      "lng": 127.06160444,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/670488287"
+    }
+  },
+  "name|화성|홍오빠": null,
+  "name|화성|뜰안에 화성시청점": {
+    "address": "경기 화성시 만세구 남양읍 역골로 29-13",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "뜰안에 화성시청점",
+    "location": {
+      "lat": 37.20185842,
+      "lng": 126.82655982,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/1730942315"
+    }
+  },
+  "name|화성|도이재": null,
+  "name|화성|트레이더스 홀세일클": null,
+  "name|화성|보영만두": null,
+  "name|화성|완뚝순두부 여의도점": null,
+  "name|화성|이지구김밥": {
+    "address": "경기 화성시 효행구 봉담읍 상리2길 55",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "이지구김밥",
+    "location": {
+      "lat": 37.22507643,
+      "lng": 126.94695805,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/1412387209"
+    }
+  },
+  "name|화성|디저트39 화성시청점": null,
+  "name|화성|임곡칼국수": null,
+  "name|화성|해피홈": null,
+  "name|화성|카페 기와": {
+    "address": "경기 화성시 병점구 효행로 501-5",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "카페기와",
+    "location": {
+      "lat": 37.20765515,
+      "lng": 126.98855006,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/415807048"
+    }
+  },
+  "name|화성|음머그릴": {
+    "address": "경기 화성시 동탄구 동탄순환대로14길 82-14",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "음머그릴",
+    "location": {
+      "lat": 37.16946355,
+      "lng": 127.12059055,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/1098979256"
+    }
+  },
+  "name|화성|나인블럭 동탄삼성 sdi점": null,
+  "name|화성|할리스 화성만세DT": null,
+  "name|화성|향남읍(바다양푼이동태탕)": null,
+  "name|화성|월수금화성점": null,
+  "name|화성|또래오래파파빈": null,
+  "name|화성|화성상사": null,
+  "name|화성|GS병점그린점": null,
+  "name|화성|달구지": null,
+  "name|화성|육미락": null
 }
