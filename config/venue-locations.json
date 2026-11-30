@@ -13801,5 +13801,191 @@
   "name|화성|화성상사": null,
   "name|화성|GS병점그린점": null,
   "name|화성|달구지": null,
-  "name|화성|육미락": null
+  "name|화성|육미락": null,
+  "name|화성|한국의 밥상": {
+    "address": "경기 화성시 동탄구 지산2길 3-10",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "한국의밥상",
+    "location": {
+      "lat": 37.20620212,
+      "lng": 127.11336618,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/379654282"
+    }
+  },
+  "name|용인|초밥에진심 회전초밥": null,
+  "name|수원|홍라드4호점": null,
+  "name|화성|산골남양": null,
+  "name|용인|투썸플레이스 기흥구청점": null,
+  "name|수원|둥근상시골집": null,
+  "name|화성|스시노백쉐프 화성시청점": {
+    "address": "경기 화성시 만세구 남양읍 시청로160번길 10",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "스시노백쉐프 화성시청점",
+    "location": {
+      "lat": 37.19716467,
+      "lng": 126.82829727,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/2016179783"
+    }
+  },
+  "name|용인|버드실내린천": null,
+  "name|수원|램미가\n양갈비\n양꼬치": null,
+  "name|화성|라온트리 화성점": null,
+  "name|용인|정담명가 남원추어탕": null,
+  "name|수원|하동\n(메드포갈릭)": null,
+  "name|화성|태안농협하나로마트 능동점": null,
+  "name|용인|강남꼼장어": {
+    "address": "경기 용인시 기흥구 강남서로 9",
+    "spending_city": "용인",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "강남꼼장어",
+    "location": {
+      "lat": 37.27210095,
+      "lng": 127.12672856,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/12081931"
+    }
+  },
+  "name|화성|통큰솥뚜껑닭볶음탕": null,
+  "name|용인|서가앤쿡": null,
+  "name|화성|인생돈가스": null,
+  "name|용인|텐퍼센트커피 기흥구청점": {
+    "address": "경기 용인시 기흥구 관곡로64번길 18",
+    "spending_city": "용인",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "텐퍼센트커피 기흥구청점",
+    "location": {
+      "lat": 37.28089757,
+      "lng": 127.11270457,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/212738839"
+    }
+  },
+  "name|화성|노성일 참치": null,
+  "name|용인|호마레": {
+    "address": "경기 용인시 기흥구 구갈로72번길 10",
+    "spending_city": "용인",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "호마레",
+    "location": {
+      "lat": 37.28059863,
+      "lng": 127.11248537,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/18692095"
+    }
+  },
+  "name|화성|뚜레쥬르": null,
+  "name|용인|연남식당\n한국훼밍웨이베이커리카페": null,
+  "name|화성|해화동": null,
+  "name|용인|진삼미 동태탕": null,
+  "name|화성|목동(크크머핀)": null,
+  "name|용인|오월의 곤드레 죽전점": null,
+  "name|화성|수원시 장안구(백세짬뽕)": null,
+  "name|용인|장수마울": null,
+  "name|화성|살살녹소 향남점": null,
+  "name|용인|오가네 생선구이": {
+    "address": "경기 용인시 처인구 중부대로 1113-1",
+    "spending_city": "용인",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "오가네생선구이",
+    "location": {
+      "lat": 37.24157864,
+      "lng": 127.16954036,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/1403502452"
+    }
+  },
+  "name|화성|오늘의 꾸움(TODAY'S": null,
+  "name|용인|둥지뜰가든": null,
+  "name|화성|하나로마트 국회점": null,
+  "name|용인|안나비니": null,
+  "name|화성|재인푸드": null,
+  "name|용인|할머니부뚜막": null,
+  "name|화성|로코코쇼파 동탄전시": null,
+  "name|화성|여의도 부대찌개": null,
+  "name|화성|곤드레향기": null,
+  "name|화성|정인면옥": null,
+  "name|화성|경기기획": null,
+  "name|화성|일품양평해장국": null,
+  "name|화성|팔탄면(심봤다두루치기)": null,
+  "name|화성|비아르": null,
+  "name|화성|갈비명가": null,
+  "name|화성|대가떡방": null,
+  "name|화성|왕골남서문장작불곰탕": null,
+  "name|화성|삼백돈돈가츠": null,
+  "name|화성|상현이네아구찜": {
+    "address": "경기 화성시 만세구 우정읍 조암동로36번길 53",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "상현이네아구찜",
+    "location": {
+      "lat": 37.08662059,
+      "lng": 126.82380286,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/1641184330"
+    }
+  },
+  "name|화성|향남읍(카페무하로)": null,
+  "name|화성|몬도커피츄러스": null,
+  "name|화성|카페바다백미": {
+    "address": "경기 화성시 만세구 서신면 백미길 210-35",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "카페바다백미",
+    "location": {
+      "lat": 37.14345643,
+      "lng": 126.68014266,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/1183428462"
+    }
+  },
+  "name|화성|솔모로아띠카페빵선생": {
+    "address": "경기 화성시 만세구 남양읍 화성로 1057-7",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "솔모로아띠카페빵선생",
+    "location": {
+      "lat": 37.20549526,
+      "lng": 126.80251568,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/1769266278"
+    }
+  },
+  "name|화성|서화성농업협동조합": null,
+  "name|화성|커피볶는 곰다방": {
+    "address": "경기 화성시 동탄구 노작로4길 39-16",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "커피볶는곰다방",
+    "location": {
+      "lat": 37.19802186,
+      "lng": 127.07560234,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/12027645"
+    }
+  },
+  "name|화성|제철쌈밥&샤브칼국수": null
 }
