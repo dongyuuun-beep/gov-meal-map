@@ -402,5 +402,37 @@
     "spending_city": "화성",
     "matched_address": "경기도 화성시 동탄솔빛로 68",
     "evidence_url": "https://www.openstreetmap.org/way/569995755"
+  },
+  "경기|용인|금학로|155": {
+    "lat": 37.2403649,
+    "lng": 127.1810881,
+    "precision": "address",
+    "spending_city": "용인",
+    "matched_address": "경기도 용인시 금학로 155",
+    "evidence_url": "https://www.openstreetmap.org/node/9092980867"
+  },
+  "경기|용인|용인대학로|86": {
+    "lat": 37.2318925,
+    "lng": 127.1744109,
+    "precision": "address",
+    "spending_city": "용인",
+    "matched_address": "경기도 용인시 용인대학로 86",
+    "evidence_url": "https://www.openstreetmap.org/way/1550149275"
+  },
+  "경기|수원|권중로|66": {
+    "lat": 37.2520645,
+    "lng": 127.0310262,
+    "precision": "address",
+    "spending_city": "수원",
+    "matched_address": "경기도 수원시 권중로 66",
+    "evidence_url": "https://www.openstreetmap.org/way/774905375"
+  },
+  "경기|용인|금령로71번길|16": {
+    "lat": 37.2364222,
+    "lng": 127.2039908,
+    "precision": "address",
+    "spending_city": "용인",
+    "matched_address": "경기도 용인시 금령로71번길 16",
+    "evidence_url": "https://www.openstreetmap.org/node/9092980869"
   }
 }
