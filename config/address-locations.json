@@ -434,5 +434,13 @@
     "spending_city": "용인",
     "matched_address": "경기도 용인시 금령로71번길 16",
     "evidence_url": "https://www.openstreetmap.org/node/9092980869"
+  },
+  "경기|용인|강남서로|9": {
+    "lat": 37.2721154,
+    "lng": 127.1266898,
+    "precision": "address",
+    "spending_city": "용인",
+    "matched_address": "경기도 용인시 강남서로 9",
+    "evidence_url": "https://www.openstreetmap.org/node/13891563467"
   }
 }
