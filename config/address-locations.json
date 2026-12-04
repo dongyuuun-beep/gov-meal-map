@@ -442,5 +442,29 @@
     "spending_city": "용인",
     "matched_address": "경기도 용인시 강남서로 9",
     "evidence_url": "https://www.openstreetmap.org/node/13891563467"
+  },
+  "경기|용인|풍덕천로139번길|3": {
+    "lat": 37.3240228,
+    "lng": 127.0964447,
+    "precision": "address",
+    "spending_city": "용인",
+    "matched_address": "경기도 용인시 풍덕천로139번길 3",
+    "evidence_url": "https://www.openstreetmap.org/way/1318029877"
+  },
+  "경기|용인|풍덕천로|131": {
+    "lat": 37.3235505,
+    "lng": 127.0961105,
+    "precision": "address",
+    "spending_city": "용인",
+    "matched_address": "경기도 용인시 풍덕천로 131",
+    "evidence_url": "https://www.openstreetmap.org/way/490828431"
+  },
+  "경기|용인|풍덕천로130번길|5-3": {
+    "lat": 37.3232192,
+    "lng": 127.0967126,
+    "precision": "address",
+    "spending_city": "용인",
+    "matched_address": "경기도 용인시 풍덕천로130번길 5-3",
+    "evidence_url": "https://www.openstreetmap.org/way/1319996778"
   }
 }
