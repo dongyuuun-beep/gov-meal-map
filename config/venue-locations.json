@@ -15451,5 +15451,329 @@
   },
   "name|화성|얼룩말식당 화성시청": null,
   "name|화성|홍가네집동태찌개": null,
-  "name|화성|안일옥": null
+  "name|화성|안일옥": null,
+  "address|화성|노작로|203": {
+    "address": "화성시 동탄구 노작로 203, 11호",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "source_address",
+    "location": {
+      "lat": 37.2062167128798,
+      "lng": 127.07480067748,
+      "precision": "address",
+      "match_method": "source_address",
+      "evidence_url": "https://map.kakao.com/?q=%EA%B2%BD%EA%B8%B0+%ED%99%94%EC%84%B1%EC%8B%9C+%EB%8F%99%ED%83%84%EA%B5%AC+%EB%85%B8%EC%9E%91%EB%A1%9C+203"
+    }
+  },
+  "name|용인|금손식당": {
+    "address": "경기 용인시 처인구 금령로27번길 6-5",
+    "spending_city": "용인",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "금손식당",
+    "location": {
+      "lat": 37.23546905,
+      "lng": 127.19990198,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/2041967699"
+    }
+  },
+  "name|수원|인계백화점약국": null,
+  "address|화성|동탄순환대로5길|15": {
+    "address": "화성시 동탄구 동탄순환대로5길 15 1층",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "source_address",
+    "location": {
+      "lat": 37.1661079298644,
+      "lng": 127.09964389763,
+      "precision": "address",
+      "match_method": "source_address",
+      "evidence_url": "https://map.kakao.com/?q=%EA%B2%BD%EA%B8%B0+%ED%99%94%EC%84%B1%EC%8B%9C+%EB%8F%99%ED%83%84%EA%B5%AC+%EB%8F%99%ED%83%84%EC%88%9C%ED%99%98%EB%8C%80%EB%A1%9C5%EA%B8%B8+15"
+    }
+  },
+  "name|용인|멸치국시와돈까스": null,
+  "name|화성|교동짬뽕": null,
+  "name|용인|방자네바지락칼국수": {
+    "address": "경기 용인시 기흥구 어정로 134-4",
+    "spending_city": "용인",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "방자네바지락칼국수",
+    "location": {
+      "lat": 37.27487126,
+      "lng": 127.14438113,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/10393041"
+    }
+  },
+  "name|화성|카페정보라": {
+    "address": "경기 화성시 효행구 비봉면 화성로1617번길 14-15",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "카페정보라",
+    "location": {
+      "lat": 37.22903237,
+      "lng": 126.85700781,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/894697476"
+    }
+  },
+  "name|용인|하나로마트": null,
+  "name|화성|더카페병점점": {
+    "address": "경기 화성시 병점구 경기대로1010번길 10",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "더카페 병점점",
+    "location": {
+      "lat": 37.2064172,
+      "lng": 127.03725338,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/1777582173"
+    }
+  },
+  "name|용인|마루가든": {
+    "address": "경기 용인시 처인구 백암면 청계로49번길 14-8",
+    "spending_city": "용인",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "마루가든",
+    "location": {
+      "lat": 37.15827427,
+      "lng": 127.38942091,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/1456357303"
+    }
+  },
+  "name|화성|남경막국수": null,
+  "name|용인|칼리오페": null,
+  "name|화성|금화왕돈까스 화성봉담점": {
+    "address": "경기 화성시 효행구 봉담읍 동화길 93-12",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "금화왕돈까스 화성봉담점",
+    "location": {
+      "lat": 37.21680623,
+      "lng": 126.95975025,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/811332175"
+    }
+  },
+  "name|용인|마루한콩나물국밥": null,
+  "name|화성|롤링힐스": null,
+  "name|용인|청담동샤브": null,
+  "name|화성|창억떡": null,
+  "name|용인|마스에프앤비": null,
+  "name|화성|육대장(향남점)": {
+    "address": "경기 화성시 만세구 향남읍 발안로 103-30",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "육대장 향남점",
+    "location": {
+      "lat": 37.13205299,
+      "lng": 126.92194695,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/22455202"
+    }
+  },
+  "name|용인|이가네참숯구이": {
+    "address": "경기 용인시 처인구 금령로27번길 17",
+    "spending_city": "용인",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "이가네참숯구이",
+    "location": {
+      "lat": 37.23586362,
+      "lng": 127.1983456,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/1125046634"
+    }
+  },
+  "name|화성|폰&카페": null,
+  "name|용인|HED coffee": null,
+  "name|화성|동탄구 풀무골로110번길 1(중동)(쭈꾸미잘하는집)": null,
+  "name|용인|속초종합어시장": null,
+  "name|화성|강산골전통뼈해장국": null,
+  "name|용인|도노커피": null,
+  "name|화성|카페쉼": null,
+  "name|용인|한재미나리": null,
+  "name|화성|샐리박스": {
+    "address": "경기 화성시 동탄구 동탄순환대로8길 16",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "샐리박스",
+    "location": {
+      "lat": 37.16425474,
+      "lng": 127.11021185,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/1771560318"
+    }
+  },
+  "name|용인|화화 돼지갈비": null,
+  "name|화성|발도스커피 화성병점": null,
+  "name|용인|카페뜨랑슈아": null,
+  "name|화성|도토리약국": null,
+  "name|용인|한숲아구찜해물": {
+    "address": "경기 용인시 처인구 남사읍 아곡로 88",
+    "spending_city": "용인",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "한숲아구찜해물",
+    "location": {
+      "lat": 37.15421398,
+      "lng": 127.16610302,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/2008086"
+    }
+  },
+  "name|화성|경성집": null,
+  "name|용인|램미가양갈비양꼬치": null,
+  "name|화성|메가엠지씨커피봉담점": {
+    "address": "경기 화성시 효행구 봉담읍 동화길 93-8",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "메가MGC커피 봉담점",
+    "location": {
+      "lat": 37.21670884,
+      "lng": 126.95950807,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/1561337618"
+    }
+  },
+  "name|용인|명동손칼국수": {
+    "address": "경기 용인시 수지구 신봉2로 2",
+    "spending_city": "용인",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "명동손칼국수",
+    "location": {
+      "lat": 37.32329505,
+      "lng": 127.07783747,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/16592728"
+    }
+  },
+  "name|화성|다인생고기": {
+    "address": "경기 화성시 효행구 봉담읍 동화새터길 119",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "다인생고기",
+    "location": {
+      "lat": 37.21634198,
+      "lng": 126.96183817,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/14856440"
+    }
+  },
+  "name|용인|이마트 동백점": null,
+  "name|화성|바불리옛날왕만두": null,
+  "name|용인|면선당": {
+    "address": "경기 용인시 수지구 대지로 72",
+    "spending_city": "용인",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "면선당",
+    "location": {
+      "lat": 37.32926454,
+      "lng": 127.11703962,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/1045575954"
+    }
+  },
+  "name|화성|카페 루멘": null,
+  "name|용인|방일해장국": null,
+  "name|화성|백청우칼국수": null,
+  "name|용인|일쩜오쭈꾸미": {
+    "address": "경기 용인시 기흥구 동백중앙로 221",
+    "spending_city": "용인",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "일쩜오쭈꾸미",
+    "location": {
+      "lat": 37.27312279,
+      "lng": 127.15052939,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/11865498"
+    }
+  },
+  "name|화성|카페 포레": null,
+  "name|용인|153포인츠부대찌개 명지대점": {
+    "address": "경기 용인시 처인구 명지로 77-1",
+    "spending_city": "용인",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "153포인츠부대찌개 명지대점",
+    "location": {
+      "lat": 37.22920344,
+      "lng": 127.18819337,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/27334401"
+    }
+  },
+  "name|화성|화성전골 등": null,
+  "name|용인|정원유통(정일11번지)": null,
+  "name|화성|씨이십칠 제부도해상케이블카점": null,
+  "name|용인|복돼지식당": null,
+  "name|화성|바다상회해물칼국수본점": null,
+  "name|용인|오슈로": {
+    "address": "경기 용인시 기흥구 마북로247번길 3",
+    "spending_city": "용인",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "오슈로",
+    "location": {
+      "lat": 37.30923655,
+      "lng": 127.13065211,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/1959680684"
+    }
+  },
+  "name|화성|로네펠트티하우스": null,
+  "name|용인|강원도토속식당": null,
+  "name|화성|신세계프라퍼티 코엑스몰": null,
+  "name|용인|수복삼계탕": null,
+  "name|화성|황포돗대": null,
+  "name|화성|자연그리고어반": null,
+  "name|화성|송강식당": null,
+  "name|화성|스템 코엑스": null,
+  "name|화성|보난자커피": null,
+  "name|화성|모박사부대찌개": null,
+  "name|화성|아오내순대 코엑스몰점": null,
+  "name|화성|열구자": null,
+  "name|화성|재희키친": null,
+  "name|화성|스시한판": null,
+  "name|화성|주식회사 아리수만찬잠실": null,
+  "name|화성|자연콩": null,
+  "name|화성|주식회사 곰바우": null,
+  "name|화성|커피빈 코엑스웨스턴": null,
+  "name|화성|곰바우": null,
+  "name|화성|이화옥": null,
+  "name|화성|서울 강남구 영동대로 513. 지하1층 108(동경)": null,
+  "name|화성|FAVE": null,
+  "name|화성|강경불고기 오산부산동점": null,
+  "name|화성|(주)홈마트서인천": null
 }

@@ -466,5 +466,21 @@
     "spending_city": "용인",
     "matched_address": "경기도 용인시 풍덕천로130번길 5-3",
     "evidence_url": "https://www.openstreetmap.org/way/1319996778"
+  },
+  "경기|용인|풍덕천로140번길|5-11": {
+    "lat": 37.3238193,
+    "lng": 127.0977157,
+    "precision": "address",
+    "spending_city": "용인",
+    "matched_address": "경기도 용인시 풍덕천로140번길 5-11",
+    "evidence_url": "https://www.openstreetmap.org/way/1319996745"
+  },
+  "경기|용인|풍덕천로|116": {
+    "lat": 37.3223175,
+    "lng": 127.0949932,
+    "precision": "address",
+    "spending_city": "용인",
+    "matched_address": "경기도 용인시 풍덕천로 116",
+    "evidence_url": "https://www.openstreetmap.org/way/389163887"
   }
 }
