@@ -482,5 +482,13 @@
     "spending_city": "용인",
     "matched_address": "경기도 용인시 풍덕천로 116",
     "evidence_url": "https://www.openstreetmap.org/way/389163887"
+  },
+  "경기|용인|신봉2로|2": {
+    "lat": 37.3231205,
+    "lng": 127.0780683,
+    "precision": "address",
+    "spending_city": "용인",
+    "matched_address": "경기도 용인시 신봉2로 2",
+    "evidence_url": "https://www.openstreetmap.org/way/366792548"
   }
 }
