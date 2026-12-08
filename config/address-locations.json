@@ -490,5 +490,13 @@
     "spending_city": "용인",
     "matched_address": "경기도 용인시 신봉2로 2",
     "evidence_url": "https://www.openstreetmap.org/way/366792548"
+  },
+  "경기|화성|동탄역로|160": {
+    "lat": 37.2003887,
+    "lng": 127.0974134,
+    "precision": "address",
+    "spending_city": "화성",
+    "matched_address": "경기도 화성시 동탄역로 160",
+    "evidence_url": "https://www.openstreetmap.org/node/10722894182"
   }
 }
