@@ -498,5 +498,13 @@
     "spending_city": "화성",
     "matched_address": "경기도 화성시 동탄역로 160",
     "evidence_url": "https://www.openstreetmap.org/node/10722894182"
+  },
+  "경기|화성|사랑길|175": {
+    "lat": 37.0851979,
+    "lng": 126.8277043,
+    "precision": "address",
+    "spending_city": "화성",
+    "matched_address": "경기도 화성시 사랑길 175",
+    "evidence_url": "https://www.openstreetmap.org/way/1378831470"
   }
 }
