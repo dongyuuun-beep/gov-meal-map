@@ -646,5 +646,29 @@
   "소래포구해남수산": null,
   "옛날주막집설렁탕(인천 강화군 소재)": null,
   "쭈꾸미일당백": null,
-  "GS25인천시청점": null
+  "GS25인천시청점": null,
+  "남도마루": null,
+  "컨퍼런스하우스달개비 정동점": null,
+  "우마미": null,
+  "모도우 광화문점": {
+    "address": "서울 종로구 율곡로 6",
+    "address_match": "name_city",
+    "matched_merchant": "모도우 광화문점",
+    "spending_region": "서울",
+    "spending_city": null,
+    "location": {
+      "lat": 37.57548579,
+      "lng": 126.98050972,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/2134704002"
+    }
+  },
+  "은성한정식 주식회사": null,
+  "경성한우국밥": null,
+  "황금복국": null,
+  "소야원": null,
+  "고려삼계탕": null,
+  "주식회사 진가와코리아 광화문점": null,
+  "야미도": null
 }

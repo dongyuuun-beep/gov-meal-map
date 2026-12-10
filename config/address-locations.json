@@ -506,5 +506,13 @@
     "spending_city": "화성",
     "matched_address": "경기도 화성시 사랑길 175",
     "evidence_url": "https://www.openstreetmap.org/way/1378831470"
+  },
+  "경기|화성|병점중앙로170번길|24": {
+    "lat": 37.2140617,
+    "lng": 127.036976,
+    "precision": "address",
+    "spending_city": "화성",
+    "matched_address": "경기도 화성시 병점중앙로170번길 24",
+    "evidence_url": "https://www.openstreetmap.org/way/1200746274"
   }
 }
