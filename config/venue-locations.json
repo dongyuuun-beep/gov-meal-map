@@ -17572,5 +17572,296 @@
       "match_method": "name_city",
       "evidence_url": "https://place.map.kakao.com/2013218072"
     }
+  },
+  "name|화성|(주)코페이": null,
+  "address|용인|백자로|579": null,
+  "name|수원|계동돼지": {
+    "address": "경기 수원시 팔달구 인계로124번길 49",
+    "spending_city": "수원",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "계동돼지",
+    "location": {
+      "lat": 37.26505113,
+      "lng": 127.0304932,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/1787697556"
+    }
+  },
+  "name|화성|정추어탕": {
+    "address": "경기 화성시 만세구 송산면 송산로 81-12",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "정추어탕",
+    "location": {
+      "lat": 37.21635903,
+      "lng": 126.72827521,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/417339771"
+    }
+  },
+  "name|용인|김도연 일품밥상": {
+    "address": "경기 용인시 수지구 수지로342번길 7",
+    "spending_city": "용인",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "김도연일품밥상",
+    "location": {
+      "lat": 37.32755167,
+      "lng": 127.09603467,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/1479387157"
+    }
+  },
+  "name|수원|소미담\n수원시청": null,
+  "name|화성|남해굴국밥": {
+    "address": "경기 화성시 동탄구 여울로4길 37-3",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "남해굴국밥",
+    "location": {
+      "lat": 37.21698172,
+      "lng": 127.05626528,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/688947843"
+    }
+  },
+  "name|용인|카페비움": {
+    "address": "경기 용인시 기흥구 용인향교로20번길 7",
+    "spending_city": "용인",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "카페비움",
+    "location": {
+      "lat": 37.29652146,
+      "lng": 127.12014231,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/454250780"
+    }
+  },
+  "name|수원|아마노": null,
+  "name|화성|풀리한정식": null,
+  "name|용인|금가네장터 남사점": {
+    "address": "경기 용인시 처인구 남사읍 처인성로 6",
+    "spending_city": "용인",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "금가네장터 남사점",
+    "location": {
+      "lat": 37.10825496,
+      "lng": 127.13280367,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/2105978347"
+    }
+  },
+  "name|수원|샐러디\n인계점": {
+    "address": "경기 수원시 팔달구 권광로 174",
+    "spending_city": "수원",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "샐러디 인계점",
+    "location": {
+      "lat": 37.26301597,
+      "lng": 127.03275833,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/2013107673"
+    }
+  },
+  "name|화성|설대감": null,
+  "name|용인|공원섞어동태탕 용인중학본점": null,
+  "name|화성|최미자소머리국밥": null,
+  "name|용인|와할인마트 흥덕점": null,
+  "name|화성|한마음정육식당 봉담": null,
+  "name|용인|하노이별 기흥점": null,
+  "name|화성|마포소금구이": {
+    "address": "경기 화성시 만세구 향남읍 은행나무로802번길 5",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "마포소금구이",
+    "location": {
+      "lat": 37.12037717,
+      "lng": 126.91817593,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/1393514082"
+    }
+  },
+  "name|용인|파리바게뜨": null,
+  "name|화성|마마민": {
+    "address": "경기 화성시 만세구 장안면 3.1만세로 228",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "마마민",
+    "location": {
+      "lat": 37.09394886,
+      "lng": 126.8324291,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/1191735580"
+    }
+  },
+  "name|용인|우가향": {
+    "address": "경기 용인시 기흥구 동백중앙로 225-6",
+    "spending_city": "용인",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "우가향",
+    "location": {
+      "lat": 37.27396077,
+      "lng": 127.15051978,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/80912949"
+    }
+  },
+  "name|화성|태백칡냉면": null,
+  "name|용인|하나정육식당": {
+    "address": "경기 용인시 기흥구 기흥로 10-1",
+    "spending_city": "용인",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "하나정육식당",
+    "location": {
+      "lat": 37.27709358,
+      "lng": 127.11622814,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/18560468"
+    }
+  },
+  "name|화성|가츠왕 여의도점": null,
+  "name|용인|토종순대국": null,
+  "name|화성|가람부대찌개": null,
+  "name|용인|자작마을 본점": null,
+  "name|화성|양심소": null,
+  "name|용인|시골애 낙지볶음": null,
+  "name|화성|국회의원식당(카페)": null,
+  "name|용인|제주오겹살": null,
+  "name|화성|템플럼": null,
+  "name|용인|동궁염소탕": {
+    "address": "경기 용인시 처인구 동부로 166",
+    "spending_city": "용인",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "동궁염소탕",
+    "location": {
+      "lat": 37.22235623,
+      "lng": 127.22449105,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/9330119"
+    }
+  },
+  "name|화성|다과익선": {
+    "address": "경기 화성시 동탄구 동탄순환대로 823",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "다과익선",
+    "location": {
+      "lat": 37.20864175,
+      "lng": 127.0976423,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/1978220093"
+    }
+  },
+  "name|용인|옥산가든": {
+    "address": "경기 용인시 처인구 백암면 근창로 21",
+    "spending_city": "용인",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "옥산가든",
+    "location": {
+      "lat": 37.16404247,
+      "lng": 127.37242405,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/9291131"
+    }
+  },
+  "name|화성|주식회사 이레프레시": null,
+  "name|용인|소근소근": null,
+  "name|화성|백두산식당": null,
+  "name|화성|이지피쥐": null,
+  "name|화성|커피랩 케니야": null,
+  "name|화성|주막보리밥": null,
+  "name|화성|농협하나로마트 동탄점": null,
+  "name|화성|더포동탄점": {
+    "address": "경기 화성시 동탄구 동탄역로 102",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "더포 동탄점",
+    "location": {
+      "lat": 37.19660002,
+      "lng": 127.09775068,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/560392801"
+    }
+  },
+  "name|화성|파리바게트 화성사강": null,
+  "name|화성|파리바게트&엘까미노": null,
+  "name|화성|럭키식자재할인마트": null,
+  "name|화성|동탄과일바구니 바스켓 프루타 Basket Fruta": null,
+  "name|화성|모시보드레떡 동탄점": {
+    "address": "경기 화성시 동탄구 여울로4길 43-14",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "모시보드레떡 동탄점",
+    "location": {
+      "lat": 37.2158012,
+      "lng": 127.05657198,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/1718682473"
+    }
+  },
+  "name|화성|자작나무갈비 무봉산점": {
+    "address": "경기 화성시 동탄구 풀무골로110번길 22",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "자작나무갈비 무봉산점",
+    "location": {
+      "lat": 37.20353124,
+      "lng": 127.14043545,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/889234125"
+    }
+  },
+  "name|화성|태리라떼": null,
+  "name|화성|평상집(화성향남점)": null,
+  "name|화성|와룡각": null,
+  "name|화성|장수집": null,
+  "name|화성|남대문커피": null,
+  "name|화성|피탕김탕": null,
+  "name|화성|크리스앤벨라 화성예술의전당점": {
+    "address": "경기 화성시 동탄구 노작로 11",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "크리스앤벨라 화성예술의전당점",
+    "location": {
+      "lat": 37.19366345,
+      "lng": 127.08619658,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/1044405524"
+    }
   }
 }
