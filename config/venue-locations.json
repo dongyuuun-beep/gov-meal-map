@@ -17863,5 +17863,184 @@
       "match_method": "name_city",
       "evidence_url": "https://place.map.kakao.com/1044405524"
     }
+  },
+  "name|화성|카페 바다백미": {
+    "address": "경기 화성시 만세구 서신면 백미길 210-35",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "카페바다백미",
+    "location": {
+      "lat": 37.14345643,
+      "lng": 126.68014266,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/1183428462"
+    }
+  },
+  "name|용인|해마루": null,
+  "name|화성|민들레화로": null,
+  "name|용인|강가갈비탕": null,
+  "name|화성|황금성": null,
+  "name|용인|강촌손두부": null,
+  "name|화성|본가갈비탕": null,
+  "name|화성|남양맛집 구스토": null,
+  "name|화성|스타벅스 남양화성로DT점": {
+    "address": "경기 화성시 만세구 남양읍 화성로 1166",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "스타벅스 남양화성로DT점",
+    "location": {
+      "lat": 37.21103076,
+      "lng": 126.81328814,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/1137220769"
+    }
+  },
+  "name|화성|소문난왕대구뽈찜": null,
+  "name|화성|향남읍(훈장골갈비집화성점)": null,
+  "name|화성|이성당 동탄점": {
+    "address": "경기 화성시 동탄구 여울동 1089 지하1층",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "이성당 동탄점",
+    "location": {
+      "lat": 37.20092619,
+      "lng": 127.09747578,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/1912904000"
+    }
+  },
+  "name|화성|아티제 세종문화회관점": null,
+  "name|화성|사계절": null,
+  "name|화성|현대그린식자재마트": null,
+  "name|화성|한일마트(주)": null,
+  "name|화성|두꺼비부대찌개": null,
+  "name|화성|고기로말하다": null,
+  "name|화성|버거트리": null,
+  "name|화성|친구네수산": {
+    "address": "경기 화성시 동탄구 노작로2길 20",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "친구네수산",
+    "location": {
+      "lat": 37.19609199,
+      "lng": 127.07946266,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/1699427044"
+    }
+  },
+  "name|화성|호호케이크": {
+    "address": "경기 화성시 효행구 봉담읍 장등2길 6-15",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "호호케이크",
+    "location": {
+      "lat": 37.22029989,
+      "lng": 126.94679126,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/994912325"
+    }
+  },
+  "name|화성|우지커피 송산그린시티점": {
+    "address": "경기 화성시 만세구 꽃내음2길 4-10",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "우지커피 송산그린시티점",
+    "location": {
+      "lat": 37.28534702,
+      "lng": 126.81559459,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/1984859868"
+    }
+  },
+  "name|화성|템티드": {
+    "address": "경기 화성시 동탄구 동탄첨단산업1로 27",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "템티드",
+    "location": {
+      "lat": 37.21102338,
+      "lng": 127.08947211,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/893894343"
+    }
+  },
+  "name|화성|한가네남원추어탕": {
+    "address": "경기 화성시 만세구 송산면 화성로 459",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "한가네남원추어탕",
+    "location": {
+      "lat": 37.21238458,
+      "lng": 126.73953617,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/2012169183"
+    }
+  },
+  "name|화성|안동국밥 화성남양점": null,
+  "name|화성|커피하라": null,
+  "name|화성|매머드익스프레스": null,
+  "name|화성|라플라스": {
+    "address": "경기 화성시 만세구 남양읍 고향의봄길 310-3",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "라플라스",
+    "location": {
+      "lat": 37.17668078,
+      "lng": 126.83638932,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/1711718506"
+    }
+  },
+  "name|화성|샤브20(동탄능동점)": {
+    "address": "경기 화성시 병점구 동탄지성로 202",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "샤브20 동탄능동점",
+    "location": {
+      "lat": 37.21280012,
+      "lng": 127.05395266,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/1273446688"
+    }
+  },
+  "name|화성|카페(café)안산망개떡": null,
+  "name|화성|화성지역자활센터토리빈": null,
+  "name|화성|경복궁(동탄점)": null,
+  "name|화성|물레카페": null,
+  "name|화성|커피바오하": null,
+  "name|화성|대온당": null,
+  "name|화성|대한민국대표국수": {
+    "address": "경기 화성시 병점구 영통로 1",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "대한민국대표국수",
+    "location": {
+      "lat": 37.2314137,
+      "lng": 127.06525943,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/7827213"
+    }
   }
 }

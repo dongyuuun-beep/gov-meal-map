@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-11T16:18:01.514616+00:00",
+  "checked_at": "2026-12-12T15:33:55.514290+00:00",
   "sources": [
     {
       "source": "통일부 고위직 공개",
@@ -25,7 +25,7 @@
       "source": "인천광역시 고위직 공개",
       "url": "https://www.incheon.go.kr/open/OPEN010301",
       "status": "partial",
-      "rows": 104,
+      "rows": 72,
       "failed_files": [
         {
           "url": "https://www.incheon.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=3094861&fileTy=ATTACH&fileNo=1",
@@ -40,8 +40,8 @@
           "error": "Incheon detail table not recognized"
         },
         {
-          "url": "https://www.incheon.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=3087885&fileTy=ATTACH&fileNo=1",
-          "error": "Incheon detail table not recognized"
+          "url": "https://www.incheon.go.kr/open/OPEN010301/3087885",
+          "error": "curl: (28) Connection timed out after 10002 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds"
         }
       ]
     }
