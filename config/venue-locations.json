@@ -18042,5 +18042,103 @@
       "match_method": "name_city",
       "evidence_url": "https://place.map.kakao.com/7827213"
     }
-  }
+  },
+  "name|화성|정희광교아브뉴프랑": null,
+  "name|수원|하태우\n노란황태": {
+    "address": "경기 수원시 영통구 센트럴파크로127번길 33",
+    "spending_city": "수원",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "하태우노란황태",
+    "location": {
+      "lat": 37.29472629,
+      "lng": 127.05466299,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/26874666"
+    }
+  },
+  "name|화성|프리미엄 두부 온유담": {
+    "address": "경기 화성시 병점구 동탄지성로 184",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "프리미엄두부 온유담",
+    "location": {
+      "lat": 37.21203509,
+      "lng": 127.05599123,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/1600049049"
+    }
+  },
+  "name|화성|로컬식당": null,
+  "name|화성|김명자낙지마당동탄점": null,
+  "name|화성|고우시 동탄점": null,
+  "name|화성|본만두": null,
+  "name|화성|행복한밥상": null,
+  "name|화성|엄마부대": null,
+  "name|화성|교동분식": null,
+  "name|화성|아주매운 공주칼국수": null,
+  "name|화성|4LABS": null,
+  "name|화성|오엔에프": null,
+  "name|화성|발안순대국": null,
+  "name|화성|37.5시그니처": null,
+  "name|화성|다사랑찻집": null,
+  "name|화성|꽃내음2길 15(명태애찬)": null,
+  "name|화성|양마니 명동 찌개마을": null,
+  "name|화성|청기와타운 여의도점": null,
+  "name|화성|원풍낙지": null,
+  "name|화성|봉담 훈장골": null,
+  "name|화성|바이오스타": null,
+  "name|화성|전국5대짬뽕연화산": {
+    "address": "경기 화성시 동탄구 금곡로 257",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "전국5대짬뽕연화산",
+    "location": {
+      "lat": 37.18328839,
+      "lng": 127.07754717,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/916095694"
+    }
+  },
+  "name|화성|주식회사 스토리페이": null,
+  "name|화성|차이윤": null,
+  "name|화성|평택호휴게소": null,
+  "name|화성|이디야커피 화성진안점": {
+    "address": "경기 화성시 병점구 병점1로 221",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "이디야커피 화성진안점",
+    "location": {
+      "lat": 37.21347807,
+      "lng": 127.04194015,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/21605412"
+    }
+  },
+  "name|화성|돼통령": null,
+  "name|화성|꿀꿀이돈돈돈": null,
+  "name|화성|조가네 갑오징어 융건릉점": {
+    "address": "경기 화성시 병점구 효행로 462",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "조가네갑오징어 융건릉점",
+    "location": {
+      "lat": 37.20969565,
+      "lng": 126.98518024,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/1818629192"
+    }
+  },
+  "name|화성|속초해물탕": null,
+  "name|화성|깐부치킨(서여의도점)": null,
+  "name|화성|순남시래기(서여의도점)": null
 }
