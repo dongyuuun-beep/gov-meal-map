@@ -18140,5 +18140,109 @@
   },
   "name|화성|속초해물탕": null,
   "name|화성|깐부치킨(서여의도점)": null,
-  "name|화성|순남시래기(서여의도점)": null
+  "name|화성|순남시래기(서여의도점)": null,
+  "name|화성|6시내고향회집": null,
+  "name|용인|황금누룽지돌판오리": {
+    "address": "경기 용인시 기흥구 지삼로250번길 12",
+    "spending_city": "용인",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "황금누룽지돌판오리",
+    "location": {
+      "lat": 37.23530727,
+      "lng": 127.1361016,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/9610568"
+    }
+  },
+  "name|수원|이디야커피": null,
+  "name|화성|길림성": null,
+  "name|용인|돼통령 용인동백점": {
+    "address": "경기 용인시 기흥구 동백5로 21-8",
+    "spending_city": "용인",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "돼통령 용인동백점",
+    "location": {
+      "lat": 37.27731104,
+      "lng": 127.15316719,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/1282450373"
+    }
+  },
+  "name|수원|카페109": null,
+  "name|화성|동탄 우수미": {
+    "address": "경기 화성시 동탄구 동탄기흥로 447-14",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "동탄우수미",
+    "location": {
+      "lat": 37.20104021,
+      "lng": 127.0923755,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/318499470"
+    }
+  },
+  "name|용인|북극해 고등어": null,
+  "name|수원|㈜신화케이푸드": null,
+  "name|화성|화성시니어클럽 노노카페 화성시청점": null,
+  "name|수원|박스커피": null,
+  "name|화성|쿠우쿠우 향남점": {
+    "address": "경기 화성시 만세구 향남읍 발안양감로 211",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "쿠우쿠우 향남점",
+    "location": {
+      "lat": 37.1158827,
+      "lng": 126.91316032,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/1641922124"
+    }
+  },
+  "name|수원|뜰커피 수원시청점": null,
+  "name|화성|유스카페(Yoo's café)": null,
+  "name|화성|한보가든": {
+    "address": "경기 화성시 만세구 팔탄면 3.1만세로771번길 25",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "한보가든",
+    "location": {
+      "lat": 37.11492149,
+      "lng": 126.88121072,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/1994833200"
+    }
+  },
+  "name|화성|유한회사 피어커피": null,
+  "name|화성|FAVE 화성남양점": null,
+  "name|화성|거궁광교점": null,
+  "name|화성|창가(풀무원녹즙)": null,
+  "name|화성|디마인": null,
+  "name|화성|영의정": null,
+  "name|화성|봉담어린이문화센터 노노카페": null,
+  "name|화성|CU 동탄대방디에트르점": null,
+  "name|화성|우아당 떡집": null,
+  "name|화성|베트남쌀국수 Thuy Kieu": null,
+  "name|화성|바이오스타 카페 여의도점": null,
+  "name|화성|다산흑염소 본점": null,
+  "name|화성|일번가 복지": null,
+  "name|화성|분당만강원 광교직영점": null,
+  "name|화성|용추골미궁순대": null,
+  "name|화성|파스쿠찌서여의도점": null,
+  "name|화성|다온뜰": null,
+  "name|화성|참복집": null,
+  "name|화성|전망대카페": null,
+  "name|화성|바다마차": null,
+  "name|화성|굽네치킨 화성마도점": null,
+  "name|화성|한글빵카페": null,
+  "name|화성|청년농부 버섯농장": null,
+  "name|화성|일일향 여의도점": null
 }
