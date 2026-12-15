@@ -670,5 +670,37 @@
   "소야원": null,
   "고려삼계탕": null,
   "주식회사 진가와코리아 광화문점": null,
-  "야미도": null
+  "야미도": null,
+  "시루향기": null,
+  "트라토리아베이커리카페": {
+    "address": "경기 수원시 팔달구 효원로307번길 39",
+    "address_match": "name_city",
+    "matched_merchant": "트라토리아베이커리카페",
+    "spending_region": "경기",
+    "spending_city": "수원",
+    "location": {
+      "lat": 37.26258528,
+      "lng": 127.03584705,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/992221886"
+    }
+  },
+  "가보정1관": {
+    "address": "경기 수원시 팔달구 장다리로 282",
+    "address_match": "name_city",
+    "matched_merchant": "가보정 1관",
+    "spending_region": "경기",
+    "spending_city": "수원",
+    "location": {
+      "lat": 37.27421698,
+      "lng": 127.02866469,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/8108863"
+    }
+  },
+  "스타벅스": null,
+  "조리고": null,
+  "충남집순대국소머리국": null
 }

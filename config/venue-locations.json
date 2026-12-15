@@ -18244,5 +18244,191 @@
   "name|화성|굽네치킨 화성마도점": null,
   "name|화성|한글빵카페": null,
   "name|화성|청년농부 버섯농장": null,
-  "name|화성|일일향 여의도점": null
+  "name|화성|일일향 여의도점": null,
+  "name|화성|굽네치킨화성남양점": {
+    "address": "경기 화성시 만세구 남양읍 역골동로 20-10",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "굽네치킨 화성남양점",
+    "location": {
+      "lat": 37.20196102,
+      "lng": 126.83020585,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/947273631"
+    }
+  },
+  "name|수원|트라토리아베이커리 카페": {
+    "address": "경기 수원시 팔달구 효원로307번길 39",
+    "spending_city": "수원",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "트라토리아베이커리카페",
+    "location": {
+      "lat": 37.26258528,
+      "lng": 127.03584705,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/992221886"
+    }
+  },
+  "name|화성|본가왕뼈감자탕": null,
+  "name|수원|양평해장국": null,
+  "name|화성|섬집칼국수아구불고기": null,
+  "name|수원|시루향기": null,
+  "name|화성|내당한우": null,
+  "name|수원|수원한양설렁탕": null,
+  "name|화성|홍성군청": null,
+  "name|수원|유치회관": null,
+  "name|화성|스타벅스 화성남양dt점": {
+    "address": "경기 화성시 만세구 남양읍 시청로32번길 6",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "스타벅스 화성남양DT점",
+    "location": {
+      "lat": 37.20710762,
+      "lng": 126.81911848,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/2081755159"
+    }
+  },
+  "name|수원|명산간이음식점": null,
+  "name|화성|토핑몬스터피자화성남양점": {
+    "address": "경기 화성시 만세구 남양읍 역골로60번길 19-14",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "토핑몬스터피자 화성남양점",
+    "location": {
+      "lat": 37.20544758,
+      "lng": 126.82552088,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/2031291496"
+    }
+  },
+  "name|수원|고등반점": {
+    "address": "경기 수원시 팔달구 팔달로52번길 43",
+    "spending_city": "수원",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "고등반점",
+    "location": {
+      "lat": 37.27506378,
+      "lng": 127.00307588,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/8766434"
+    }
+  },
+  "name|화성|백미헌 능동점": {
+    "address": "경기 화성시 병점구 여울로 135",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "백미헌 능동점",
+    "location": {
+      "lat": 37.21114232,
+      "lng": 127.05366983,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/1121597562"
+    }
+  },
+  "name|수원|선가(스시선율)": null,
+  "name|화성|카페드롭탐서여의도점": null,
+  "name|수원|충남집순대국소머리국": null,
+  "name|화성|칠커피바 국회의사당점": null,
+  "name|수원|밀숲 인계점": {
+    "address": "경기 수원시 팔달구 인계로166번길 48-21",
+    "spending_city": "수원",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "밀숲 인계점",
+    "location": {
+      "lat": 37.26440341,
+      "lng": 127.03335869,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/27539008"
+    }
+  },
+  "name|화성|주식회사 천향푸드": null,
+  "name|수원|깡우동": null,
+  "name|화성|더호봉": null,
+  "name|수원|호매실장애인보호작업장": null,
+  "name|화성|오케이광고기획": null,
+  "name|수원|서해칼국수": {
+    "address": "경기 수원시 권선구 당진로32번길 12",
+    "spending_city": "수원",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "서해칼국수",
+    "location": {
+      "lat": 37.29184824,
+      "lng": 126.94128362,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/11142564"
+    }
+  },
+  "name|화성|달다곰이 수원터미널점": null,
+  "name|화성|서서갈비한식대가": null,
+  "name|화성|해금강회타운": null,
+  "name|화성|보난자커피(스타필드)": null,
+  "name|화성|돈싸롱": null,
+  "name|화성|김밥예찬": null,
+  "name|화성|백억삼계탕": {
+    "address": "경기 화성시 만세구 향남읍 푸른들판로 159",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "백억삼계탕",
+    "location": {
+      "lat": 37.13444671,
+      "lng": 126.91867736,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/334376180"
+    }
+  },
+  "name|화성|육향정육식당": {
+    "address": "경기 화성시 병점구 장조2로 12",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "육향정육식당",
+    "location": {
+      "lat": 37.20406952,
+      "lng": 126.999617,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/1527972322"
+    }
+  },
+  "name|화성|못난이꽈배기": null,
+  "name|화성|까페신명호": null,
+  "name|화성|파파밸리": null,
+  "name|화성|구운갈비에 반하다": null,
+  "name|화성|어부와 명태": null,
+  "name|화성|의정부부대찌개": null,
+  "name|화성|신교동짬뽕": null,
+  "name|화성|올리비아델리": {
+    "address": "경기 화성시 만세구 양감면 창말안길 72",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "올리비아델리",
+    "location": {
+      "lat": 37.0753411,
+      "lng": 126.94502708,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/18755902"
+    }
+  },
+  "name|화성|라홍방마라탕": null
 }
