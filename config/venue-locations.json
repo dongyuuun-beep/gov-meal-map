@@ -18430,5 +18430,104 @@
       "evidence_url": "https://place.map.kakao.com/18755902"
     }
   },
-  "name|화성|라홍방마라탕": null
+  "name|화성|라홍방마라탕": null,
+  "name|화성|본터식당": null,
+  "address|수원|효원로307번길|39": {
+    "address": "경기 수원시 팔달구 효원로307번길 39",
+    "spending_city": "수원",
+    "spending_region": "경기",
+    "address_match": "source_address",
+    "location": {
+      "lat": 37.2625832353263,
+      "lng": 127.035757425998,
+      "precision": "address",
+      "match_method": "source_address",
+      "evidence_url": "https://map.kakao.com/?q=%EA%B2%BD%EA%B8%B0+%EC%88%98%EC%9B%90%EC%8B%9C+%ED%8C%94%EB%8B%AC%EA%B5%AC+%ED%9A%A8%EC%9B%90%EB%A1%9C307%EB%B2%88%EA%B8%B8+39"
+    }
+  },
+  "name|화성|카페마도": null,
+  "address|수원|장다리로|282": {
+    "address": "경기 수원시 팔달구 장다리로 282",
+    "spending_city": "수원",
+    "spending_region": "경기",
+    "address_match": "source_address",
+    "location": {
+      "lat": 37.274228322033,
+      "lng": 127.028708890937,
+      "precision": "address",
+      "match_method": "source_address",
+      "evidence_url": "https://map.kakao.com/?q=%EA%B2%BD%EA%B8%B0+%EC%88%98%EC%9B%90%EC%8B%9C+%ED%8C%94%EB%8B%AC%EA%B5%AC+%EC%9E%A5%EB%8B%A4%EB%A6%AC%EB%A1%9C+282"
+    }
+  },
+  "name|화성|노노카페 우리꽃식물원점": null,
+  "name|수원|투어클락": null,
+  "name|화성|한남동그집": null,
+  "name|수원|송도불고기\n갤러리아백화점\n광교점": {
+    "address": "경기 수원시 영통구 광교호수공원로 300",
+    "spending_city": "수원",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "송도불고기 갤러리아백화점 광교점",
+    "location": {
+      "lat": 37.28474344,
+      "lng": 127.05893526,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/2038631718"
+    }
+  },
+  "name|화성|동인동": null,
+  "name|수원|천년수육국밥": {
+    "address": "경기 수원시 팔달구 경수대로466번길 52",
+    "spending_city": "수원",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "천년수육국밥",
+    "location": {
+      "lat": 37.26666597,
+      "lng": 127.02983319,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/143123330"
+    }
+  },
+  "name|화성|산하복집": null,
+  "name|수원|북창동순두부": null,
+  "name|화성|카페막시왕송호수점": null,
+  "name|화성|호우섬": null,
+  "name|화성|바다해": null,
+  "name|화성|문배동육칼": null,
+  "name|화성|담미온 삼성중앙역점": null,
+  "name|화성|11번가-SK pay": null,
+  "name|화성|파스쿠찌": null,
+  "name|화성|할리스 만세DT점": null,
+  "name|화성|김치찌개 미화식당": null,
+  "name|화성|㈜화성살살녹소(남양점)": null,
+  "name|화성|스타필드 테라로사": null,
+  "name|화성|삼진식품(주)": null,
+  "name|화성|곰바위 삼성동": null,
+  "name|화성|파리바게뜨 동탄숲속": null,
+  "name|화성|꽃지삼성": null,
+  "name|화성|진할매원조닭집": null,
+  "name|화성|맥도날드코엑스점": null,
+  "name|화성|강남교자": null,
+  "name|화성|옥이떡볶이": {
+    "address": "경기 화성시 동탄구 동탄순환대로19길 59",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "옥이떡볶이",
+    "location": {
+      "lat": 37.18330624,
+      "lng": 127.12080287,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/1643167348"
+    }
+  },
+  "name|화성|고설우 삼성점": null,
+  "name|화성|서울시(복드림복국)": null,
+  "name|화성|주식회사목포명가": null,
+  "name|화성|팀호완": null,
+  "name|화성|(주)신세계프라퍼티(안동찜닭&해물떡찜)": null
 }
