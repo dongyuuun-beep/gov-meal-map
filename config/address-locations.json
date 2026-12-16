@@ -514,5 +514,13 @@
     "spending_city": "화성",
     "matched_address": "경기도 화성시 병점중앙로170번길 24",
     "evidence_url": "https://www.openstreetmap.org/way/1200746274"
+  },
+  "경기|수원|창훈로80번길|46": {
+    "lat": 37.2994904,
+    "lng": 127.0290083,
+    "precision": "address",
+    "spending_city": "수원",
+    "matched_address": "경기도 수원시 창훈로80번길 46",
+    "evidence_url": "https://www.openstreetmap.org/way/1227106831"
   }
 }
