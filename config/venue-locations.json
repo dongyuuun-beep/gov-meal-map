@@ -18529,5 +18529,73 @@
   "name|화성|서울시(복드림복국)": null,
   "name|화성|주식회사목포명가": null,
   "name|화성|팀호완": null,
-  "name|화성|(주)신세계프라퍼티(안동찜닭&해물떡찜)": null
+  "name|화성|(주)신세계프라퍼티(안동찜닭&해물떡찜)": null,
+  "name|화성|명인등심 삼성점": null,
+  "name|화성|(주)고기킹": null,
+  "name|화성|스타필드 뽀모도로": null,
+  "name|화성|금복당": null,
+  "name|화성|명품생태집": null,
+  "name|화성|폴바셋(코엑스몰점)": null,
+  "name|화성|삼진어묵당 영도점": null,
+  "name|화성|다당골 과천본점": null,
+  "name|화성|이마트 화성봉담점": null,
+  "name|화성|(주)신세계프라퍼티 코엑스몰": null,
+  "name|화성|반하는 보쌈&밥상": null,
+  "name|화성|(주)커피빈코리아 삼성봉은사거리점": null,
+  "name|화성|카페드리옹": null,
+  "name|화성|누누커피": null,
+  "name|화성|(주)커피빈코리아 도": null,
+  "name|화성|일상정원 코엑스점": null,
+  "name|화성|연회다원": null,
+  "name|화성|코레일유통주식회사": null,
+  "name|화성|캇덴스시": null,
+  "name|화성|명품물회 송도점": null,
+  "name|화성|서울 강남구 영동대로115길 16 (지호한방삼계탕)": null,
+  "name|화성|밀양돼지국밥": null,
+  "name|화성|깡통분식": null,
+  "name|화성|이디야 화성태안건릉": null,
+  "name|화성|코레일네트윅스(주)": null,
+  "name|화성|셀렉토커피(화성시청점)": {
+    "address": "경기 화성시 만세구 남양읍 시청로160번길 12",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "셀렉토커피 화성시청점",
+    "location": {
+      "lat": 37.19687858,
+      "lng": 126.82798254,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/2071827155"
+    }
+  },
+  "name|화성|카페드롭탑": null,
+  "name|화성|양심소(동탄능동점)": {
+    "address": "경기 화성시 병점구 동탄지성로 169",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "양심소 동탄능동점",
+    "location": {
+      "lat": 37.21068671,
+      "lng": 127.0568498,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/1164308691"
+    }
+  },
+  "name|화성|뚱보네 화로": {
+    "address": "경기 화성시 동탄구 동탄하나1길 47-2",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "뚱보네화로",
+    "location": {
+      "lat": 37.21856886,
+      "lng": 127.05916091,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/1907113719"
+    }
+  }
 }
