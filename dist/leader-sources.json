@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-18T06:26:37.935588+00:00",
+  "checked_at": "2026-12-19T06:05:34.776836+00:00",
   "sources": [
     {
       "source": "통일부 고위직 공개",
@@ -49,7 +49,7 @@
         },
         {
           "url": "https://www.incheon.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=3094861&fileTy=ATTACH&fileNo=3",
-          "error": "Command '['curl', '-4', '-fsSL', '--connect-timeout', '5', '--max-time', '25', 'https://www.incheon.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=3094861&fileTy=ATTACH&fileNo=3']' returned non-zero exit status 28."
+          "error": "Incheon detail table not recognized"
         }
       ]
     }
