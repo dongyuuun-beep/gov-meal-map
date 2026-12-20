@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-20T06:02:22.384800+00:00",
+  "checked_at": "2026-12-20T06:11:39.203046+00:00",
   "sources": [
     {
       "source": "통일부 고위직 공개",
@@ -24,8 +24,34 @@
     {
       "source": "인천광역시 고위직 공개",
       "url": "https://www.incheon.go.kr/open/OPEN010301",
-      "status": "failed",
-      "error": "No readable leader records: [{\"url\": \"https://www.incheon.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=3099028&fileTy=ATTACH&fileNo=1\", \"error\": \"Incheon detail table not recognized\"}, {\"url\": \"https://www.incheon.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=3099028&fileTy=ATTACH&fileNo=2\", \"error\": \"Incheo"
+      "status": "partial",
+      "rows": 72,
+      "failed_files": [
+        {
+          "url": "https://www.incheon.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=3099028&fileTy=ATTACH&fileNo=1",
+          "error": "Incheon detail table not recognized"
+        },
+        {
+          "url": "https://www.incheon.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=3099028&fileTy=ATTACH&fileNo=2",
+          "error": "Incheon detail table not recognized"
+        },
+        {
+          "url": "https://www.incheon.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=3099028&fileTy=ATTACH&fileNo=3",
+          "error": "Incheon detail table not recognized"
+        },
+        {
+          "url": "https://www.incheon.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=3094861&fileTy=ATTACH&fileNo=1",
+          "error": "Incheon detail table not recognized"
+        },
+        {
+          "url": "https://www.incheon.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=3094861&fileTy=ATTACH&fileNo=2",
+          "error": "Incheon detail table not recognized"
+        },
+        {
+          "url": "https://www.incheon.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=3094861&fileTy=ATTACH&fileNo=3",
+          "error": "Incheon detail table not recognized"
+        }
+      ]
     }
   ]
 }

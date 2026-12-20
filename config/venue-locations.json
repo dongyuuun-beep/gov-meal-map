@@ -18653,5 +18653,87 @@
   "name|화성|금잔 커피앤디저트": null,
   "name|화성|향남분식": null,
   "name|화성|서동집": null,
-  "name|화성|배부장찌개가 동탄목동점": null
+  "name|화성|배부장찌개가 동탄목동점": null,
+  "name|화성|김씨가마": {
+    "address": "경기 화성시 병점구 병점서로 57",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "김씨가마",
+    "location": {
+      "lat": 37.20736917,
+      "lng": 127.03863946,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/17229491"
+    }
+  },
+  "name|화성|광릉백반": {
+    "address": "경기 화성시 만세구 팔탄면 시청로 976",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "광릉백반",
+    "location": {
+      "lat": 37.1682059,
+      "lng": 126.89682062,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/14510659"
+    }
+  },
+  "name|화성|백년화편": null,
+  "name|화성|남원한식": null,
+  "name|화성|GS25화성원평점": null,
+  "name|화성|천씨씨커피 화성팔탄": null,
+  "name|화성|해지개더블랙": null,
+  "name|화성|뭉게구름떡": {
+    "address": "경기 화성시 효행구 비봉면 간곡1길 5",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "뭉게구름떡",
+    "location": {
+      "lat": 37.24685388,
+      "lng": 126.8725597,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/2015536317"
+    }
+  },
+  "name|화성|소당(스시마루)": null,
+  "name|화성|향남읍(항아리보쌈 향남점)": null,
+  "name|화성|메가MGC커피 봉담수기청광점": {
+    "address": "경기 화성시 효행구 봉담읍 세자로 358",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "메가MGC커피 봉담수기청광점",
+    "location": {
+      "lat": 37.19753936,
+      "lng": 126.98357304,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/1628795392"
+    }
+  },
+  "name|화성|착한집 제주공항본점": null,
+  "name|화성|콩미가손두부": null,
+  "name|화성|리틀 노작": {
+    "address": "경기 화성시 동탄구 노작로4길 30-8",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "리틀노작",
+    "location": {
+      "lat": 37.19835242,
+      "lng": 127.07720213,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/27338745"
+    }
+  },
+  "name|화성|숙성도 애월점": null,
+  "name|화성|창억동탄점": null,
+  "name|화성|폴바셋 광교 경기도청": null
 }
