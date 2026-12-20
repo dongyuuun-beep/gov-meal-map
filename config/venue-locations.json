@@ -18597,5 +18597,61 @@
       "match_method": "name_city",
       "evidence_url": "https://place.map.kakao.com/1907113719"
     }
-  }
+  },
+  "name|화성|해머스탬프(HAMMER ST": null,
+  "name|화성|통큰솥뚜껑닭볶음탕화성시청점": {
+    "address": "경기 화성시 만세구 남양읍 역골로 9-5",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "통큰솥뚜껑닭볶음탕 화성시청점",
+    "location": {
+      "lat": 37.2006635,
+      "lng": 126.82833103,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/1010473519"
+    }
+  },
+  "name|화성|고봉민김밥인 화성시": null,
+  "name|화성|드림카페": null,
+  "name|화성|씨유남포아리랑점": null,
+  "name|화성|이재모피자": null,
+  "name|화성|와드커피 화성시청점": {
+    "address": "경기 화성시 만세구 남양읍 역골로49번길 13-1",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "와드커피 화성시청점",
+    "location": {
+      "lat": 37.20271398,
+      "lng": 126.82626274,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/1640943269"
+    }
+  },
+  "name|화성|맛오름": null,
+  "name|화성|대나무촌": null,
+  "name|화성|세나칼국수": null,
+  "name|화성|가마솥양평해장국": null,
+  "name|화성|감동족발": {
+    "address": "경기 화성시 동탄구 왕배산1길 20-1",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "감동족발",
+    "location": {
+      "lat": 37.18040768,
+      "lng": 127.12416196,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/722708312"
+    }
+  },
+  "name|화성|대영횟집": null,
+  "name|화성|금잔 커피앤디저트": null,
+  "name|화성|향남분식": null,
+  "name|화성|서동집": null,
+  "name|화성|배부장찌개가 동탄목동점": null
 }
