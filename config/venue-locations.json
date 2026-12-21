@@ -18735,5 +18735,86 @@
   },
   "name|화성|숙성도 애월점": null,
   "name|화성|창억동탄점": null,
-  "name|화성|폴바셋 광교 경기도청": null
+  "name|화성|폴바셋 광교 경기도청": null,
+  "name|화성|케이에프씨 동탄호수공원점": null,
+  "name|화성|궁평항 바삭바삭튀김": {
+    "address": "경기 화성시 만세구 서신면 궁평항로 1069-8",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "궁평항바삭바삭튀김",
+    "location": {
+      "lat": 37.11683163,
+      "lng": 126.68405776,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/2099695354"
+    }
+  },
+  "name|화성|코지하우스 화성향남점": {
+    "address": "경기 화성시 만세구 향남읍 상신하길로 378",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "코지하우스 화성향남점",
+    "location": {
+      "lat": 37.12167706,
+      "lng": 126.91387385,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/1149351922"
+    }
+  },
+  "name|화성|이마트24 R궁평항점": null,
+  "name|화성|서신면주민자치회사회": null,
+  "name|화성|서브웨이 동탄역점": null,
+  "name|화성|카페보스 화성병점점": {
+    "address": "경기 화성시 병점구 병점동로 79",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "카페보스 화성병점점",
+    "location": {
+      "lat": 37.21121764,
+      "lng": 127.04107594,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/173831299"
+    }
+  },
+  "name|화성|카페 엘토브": null,
+  "name|화성|먹보돌판삼겹": null,
+  "name|화성|페이브": null,
+  "name|화성|파리바게트 화성비봉": null,
+  "name|화성|바움피앤에스(주)": null,
+  "name|화성|리덕09": {
+    "address": "경기 화성시 만세구 향남읍 행정서로3길 14-7",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "리덕09",
+    "location": {
+      "lat": 37.13081331,
+      "lng": 126.91691328,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/1512843542"
+    }
+  },
+  "name|화성|봉채직화제육 닭도리": null,
+  "name|화성|향남읍(메가커피)": null,
+  "name|화성|이든하우스카페": {
+    "address": "경기 화성시 효행구 정남면 보통내길 220-28",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "이든하우스카페",
+    "location": {
+      "lat": 37.1954382,
+      "lng": 126.97022977,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/786737555"
+    }
+  }
 }

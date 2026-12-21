@@ -702,5 +702,21 @@
   },
   "스타벅스": null,
   "조리고": null,
-  "충남집순대국소머리국": null
+  "충남집순대국소머리국": null,
+  "늘봄가든": null,
+  "워낭2013": {
+    "address": "세종특별자치시 도움8로 81",
+    "address_match": "name_city",
+    "matched_merchant": "워낭2013",
+    "spending_region": "세종",
+    "spending_city": null,
+    "location": {
+      "lat": 36.50446531,
+      "lng": 127.27045504,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/1536433444"
+    }
+  },
+  "주식회사제이티알": null
 }
