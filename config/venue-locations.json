@@ -18816,5 +18816,59 @@
       "match_method": "name_city",
       "evidence_url": "https://place.map.kakao.com/786737555"
     }
-  }
+  },
+  "name|화성|1키로공룡닭강정": null,
+  "name|화성|카페서루": null,
+  "name|화성|향남읍(신동재찌개사랑)": null,
+  "name|화성|서울보리밥": null,
+  "name|화성|깡우동": null,
+  "name|화성|주식회사 바스타미": {
+    "address": "경기 화성시 동탄구 풀무골로 128-3",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "바스타미",
+    "location": {
+      "lat": 37.20553966,
+      "lng": 127.14121645,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/1189228390"
+    }
+  },
+  "name|화성|강릉해변메밀막국수": null,
+  "name|화성|가리스시": {
+    "address": "경기 화성시 병점구 영통로 14-6",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "가리스시",
+    "location": {
+      "lat": 37.2327608,
+      "lng": 127.06519636,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/1154528355"
+    }
+  },
+  "name|화성|사강전통뼈해장국": {
+    "address": "경기 화성시 만세구 송산면 사강로 99",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "사강전통뼈해장국",
+    "location": {
+      "lat": 37.21019034,
+      "lng": 126.72822072,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/1822287428"
+    }
+  },
+  "name|화성|와마트 화성점": null,
+  "name|화성|세상살이생고기": null,
+  "name|화성|동태마당": null,
+  "name|화성|7곡제면소": null,
+  "name|화성|남양읍 신남안길 304(만년명가 교동짬뽕)": null,
+  "name|화성|속초횟집": null
 }
