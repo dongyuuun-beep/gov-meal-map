@@ -18870,5 +18870,46 @@
   "name|화성|동태마당": null,
   "name|화성|7곡제면소": null,
   "name|화성|남양읍 신남안길 304(만년명가 교동짬뽕)": null,
-  "name|화성|속초횟집": null
+  "name|화성|속초횟집": null,
+  "name|화성|명가얼크니손칼국수": null,
+  "name|화성|이순례김치만두": null,
+  "name|화성|동탄별난버섯집": null,
+  "name|화성|진옥화할매닭한마리": null,
+  "name|화성|고락 봉담본점": null,
+  "name|화성|홀스커피": null,
+  "name|화성|1985커피": null,
+  "name|화성|빈티지카페": null,
+  "name|화성|닭나무집동탄점": {
+    "address": "경기 화성시 동탄구 동탄중심상가2길 29",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "닭나무집 동탄점",
+    "location": {
+      "lat": 37.20610094,
+      "lng": 127.07377985,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/1075383418"
+    }
+  },
+  "name|화성|유천냉면 화성점": {
+    "address": "경기 화성시 만세구 팔탄면 시청로739번길 24-20",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "유천냉면 화성점",
+    "location": {
+      "lat": 37.17132582,
+      "lng": 126.87831542,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/368503018"
+    }
+  },
+  "name|화성|다유과일": null,
+  "name|화성|상진관": null,
+  "name|화성|유씨네본가누룽지삼계탕": null,
+  "name|화성|동백정": null,
+  "name|화성|속초코다리냉면봉담점": null
 }
