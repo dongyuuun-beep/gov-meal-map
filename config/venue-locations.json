@@ -18911,5 +18911,72 @@
   "name|화성|상진관": null,
   "name|화성|유씨네본가누룽지삼계탕": null,
   "name|화성|동백정": null,
-  "name|화성|속초코다리냉면봉담점": null
+  "name|화성|속초코다리냉면봉담점": null,
+  "name|화성|태영생막창": null,
+  "name|화성|강남면옥 수원점": null,
+  "name|화성|프롤로그": null,
+  "name|화성|씨이십칠 제부도 해상": null,
+  "name|화성|반송동(황제오리)": null,
+  "name|화성|이스탄불케밥": null,
+  "name|화성|롯데쇼핑㈜동탄점 양산도": null,
+  "name|화성|변가네 동태전문점": {
+    "address": "경기 화성시 효행구 봉담읍 시청로 1423",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "변가네 동태전문점",
+    "location": {
+      "lat": 37.17664015,
+      "lng": 126.93556357,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/541250190"
+    }
+  },
+  "name|화성|이디야커피 동탄호수공원점": {
+    "address": "경기 화성시 동탄구 동탄대로5길 32",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "이디야커피 동탄호수공원점",
+    "location": {
+      "lat": 37.16701857,
+      "lng": 127.10390848,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/1583365292"
+    }
+  },
+  "name|화성|우렁한싼": null,
+  "name|화성|페리카나치킨": null,
+  "name|화성|솥고집(병점역점)": {
+    "address": "경기 화성시 병점구 병점노을7로 7",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "솥고집 병점역점",
+    "location": {
+      "lat": 37.20686393,
+      "lng": 127.02816606,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/186380247"
+    }
+  },
+  "name|화성|반송동(카페블루힐)": null,
+  "name|화성|카페스노우문": {
+    "address": "경기 화성시 만세구 남양읍 남양로621번길 21",
+    "spending_city": "화성",
+    "spending_region": "경기",
+    "address_match": "name_city",
+    "matched_merchant": "카페스노우문",
+    "location": {
+      "lat": 37.19666975,
+      "lng": 126.82262157,
+      "precision": "place",
+      "match_method": "name_city",
+      "evidence_url": "https://place.map.kakao.com/762516487"
+    }
+  },
+  "name|화성|남양읍(할리스화성남양점)": null
 }
