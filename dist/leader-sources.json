@@ -1,31 +1,29 @@
 {
-  "checked_at": "2026-12-24T07:14:36.081988+00:00",
+  "checked_at": "2026-12-25T07:34:17.909001+00:00",
   "sources": [
     {
       "source": "통일부 고위직 공개",
       "url": "https://www.unikorea.go.kr/web/unikorea/bbs/bbs_0000000000000125",
-      "status": "success",
-      "rows": 100,
-      "failed_files": []
+      "status": "failed",
+      "error": "curl: (28) Connection timed out after 10002 milliseconds\ncurl: (28) Connection timed out after 10001 milliseconds"
     },
     {
       "source": "농림축산식품부 고위직 공개",
       "url": "https://www.mafra.go.kr/home/5004/subview.do",
-      "status": "success",
-      "rows": 4,
-      "failed_files": []
+      "status": "failed",
+      "error": "curl: (28) Connection timed out after 10000 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds"
     },
     {
       "source": "수원시 고위직 공개",
       "url": "https://www.suwon.go.kr/web/board/BD_board.list.do?bbsCd=1037",
       "status": "failed",
-      "error": "curl: (28) Connection timed out after 10001 milliseconds\ncurl: (28) Connection timed out after 10001 milliseconds"
+      "error": "curl: (28) Connection timed out after 10002 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds"
     },
     {
       "source": "인천광역시 고위직 공개",
       "url": "https://www.incheon.go.kr/open/OPEN010301",
       "status": "failed",
-      "error": "No readable leader records: [{\"url\": \"https://www.incheon.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=3099028&fileTy=ATTACH&fileNo=1\", \"error\": \"Incheon detail table not recognized\"}, {\"url\": \"https://www.incheon.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=3099028&fileTy=ATTACH&fileNo=2\", \"error\": \"Comman"
+      "error": "curl: (28) Connection timed out after 10002 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds"
     }
   ]
 }
