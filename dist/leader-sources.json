@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-01T08:11:26.533415+00:00",
+  "checked_at": "2027-01-02T07:44:50.958828+00:00",
   "sources": [
     {
       "source": "통일부 고위직 공개",
@@ -18,9 +18,18 @@
     {
       "source": "수원시 고위직 공개",
       "url": "https://www.suwon.go.kr/web/board/BD_board.list.do?bbsCd=1037",
-      "status": "success",
-      "rows": 86,
-      "failed_files": []
+      "status": "partial",
+      "rows": 25,
+      "failed_files": [
+        {
+          "url": "https://www.suwon.go.kr/component/file/ND_fileDownload.do?id=54c662f6-5db5-4c8f-b930-16613f8f0d29",
+          "error": "Command '['curl', '-4', '-fsSL', '--connect-timeout', '5', '--max-time', '25', 'https://www.suwon.go.kr/component/file/ND_fileDownload.do?id=54c662f6-5db5-4c8f-b930-16613f8f0d29']' returned non-zero exit status 22."
+        },
+        {
+          "url": "https://www.suwon.go.kr/component/file/ND_fileDownload.do?id=12a84e9a-9f21-48c1-81af-f990842dc913",
+          "error": "Command '['curl', '-4', '-fsSL', '--connect-timeout', '5', '--max-time', '25', 'https://www.suwon.go.kr/component/file/ND_fileDownload.do?id=12a84e9a-9f21-48c1-81af-f990842dc913']' returned non-zero exit status 22."
+        }
+      ]
     },
     {
       "source": "인천광역시 고위직 공개",
@@ -46,7 +55,7 @@
         },
         {
           "url": "https://www.incheon.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=3094861&fileTy=ATTACH&fileNo=2",
-          "error": "Incheon detail table not recognized"
+          "error": "Command '['curl', '-4', '-fsSL', '--connect-timeout', '5', '--max-time', '25', 'https://www.incheon.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=3094861&fileTy=ATTACH&fileNo=2']' returned non-zero exit status 28."
         },
         {
           "url": "https://www.incheon.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=3094861&fileTy=ATTACH&fileNo=3",
